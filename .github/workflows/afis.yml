@@ -1,0 +1,16 @@
+name: Afiş arama
+on:
+  workflow_dispatch:
+    inputs:
+      sayfalar: { required: true }
+      kanallar: { required: false }
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 afis.py "$S"
+        env: { S: "${{ inputs.sayfalar }}" }
+      - run: '[ -z "$K" ] || python3 youtube.py $K'
+        env: { K: "${{ inputs.kanallar }}" }
