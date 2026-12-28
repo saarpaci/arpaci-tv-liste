@@ -8,3 +8,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 kontrol.py
+      - if: always()
+        run: python3 film_kontrol.py

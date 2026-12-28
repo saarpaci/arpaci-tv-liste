@@ -1,5 +1,5 @@
 {
- "surum": 2,
+ "surum": 3,
  "gruplar": [
   {
    "ad": "Türkiye",
@@ -417,81 +417,171 @@
  ],
  "ada": [
   {
-   "ad": "H2O & Friends",
-   "resim": "deniz",
-   "kaynak": [
-    "https://dprx6ugrwz23t.cloudfront.net/H2O_Friends_GB.m3u8"
-   ]
-  },
-  {
    "ad": "Avatar",
    "resim": "doga",
    "kaynak": [
     "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
-   ]
+   ],
+   "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/featuredImage.jpg"
   },
   {
    "ad": "Sabrina",
    "resim": "uzay",
    "kaynak": [
     "https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8"
-   ]
+   ],
+   "logo": "https://images.pluto.tv/channels/66276091cee0d900085fe053/featuredImage.jpg"
   },
   {
-   "ad": "Ninja Warrior UK",
+   "ad": "Sister Sister",
    "resim": "tepe",
    "kaynak": [
-    "https://amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv/playlist.m3u8"
-   ]
+    "https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8"
+   ],
+   "logo": "https://images.pluto.tv/channels/6695294632e25300084bb61b/featuredImage.jpg"
+  },
+  {
+   "ad": "Brat TV",
+   "resim": "yemek",
+   "kaynak": [
+    "https://brat-samsung-us.amagi.tv/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/dZk7i4lwUP4/hq720.jpg"
+  },
+  {
+   "ad": "Dennis & Gnasher",
+   "resim": "hayvan",
+   "kaynak": [
+    "https://d1upcw8nab85tc.cloudfront.net/dngn.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/OLkhWI24L4c/hq720.jpg"
+  },
+  {
+   "ad": "Barbie and Friends",
+   "resim": "tepe",
+   "kaynak": [
+    "https://d1xqdnwy1bo05f.cloudfront.net/barb.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/dP4jRC6cq3c/hq720.jpg"
+  },
+  {
+   "ad": "Mark Rober",
+   "resim": "uzay",
+   "kaynak": [
+    "https://d217xu4o9hejvm.cloudfront.net/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/26P1KyvrmjI/hq720.jpg"
+  },
+  {
+   "ad": "Brave Wilderness",
+   "resim": "doga",
+   "kaynak": [
+    "https://d95zc3i1pxhs7.cloudfront.net/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/L8_ZMNwjY5g/hq720.jpg"
+  },
+  {
+   "ad": "MasterChef UK",
+   "resim": "yemek",
+   "kaynak": [
+    "https://d1nn4ic5ci0eid.cloudfront.net/MasterchefUKPoweredbyBanijay_GB.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/Qg1urHHpZbk/hq720.jpg"
+  },
+  {
+   "ad": "Love Pets",
+   "resim": "hayvan",
+   "kaynak": [
+    "https://amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsunguk/playlist.m3u8",
+    "https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakutenAA-blueskyent-lovepetsemea-rakuten/playlist.m3u8"
+   ],
+   "logo": "https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png",
+   "zemin": "#ffffff"
+  },
+  {
+   "ad": "Rabbids Invasion",
+   "resim": "uzay",
+   "kaynak": [
+    "https://dikkyk1ckkhzq.cloudfront.net/RabiddsInvasion_GB.m3u8"
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/en/3/34/Rabbids_Invasion_original_title_card.png"
+  },
+  {
+   "ad": "Wipeout Xtra",
+   "resim": "deniz",
+   "kaynak": [
+    "https://d36nnn435goed2.cloudfront.net/WipeoutXtraPoweredbyBanijay_GB.m3u8"
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/en/5/53/Wipeout_2011_logo.png"
+  },
+  {
+   "ad": "MrBeast",
+   "resim": "uzay",
+   "kaynak": [
+    "https://d1uoaa28av70en.cloudfront.net/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/hUYP14z7zOQ/hq720.jpg"
   },
   {
    "ad": "Ninja Kidz",
    "resim": "hayvan",
    "kaynak": [
     "https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/PHffaHyhmLU/hq720.jpg"
   },
   {
    "ad": "CBBC",
    "resim": "tepe",
    "kaynak": [
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/mobile_wifi_main_hd_abr_v2.m3u8"
-   ]
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/CBBC_%282023%29.svg/500px-CBBC_%282023%29.svg.png",
+   "zemin": "#12303a"
   },
   {
    "ad": "Pop",
    "resim": "uzay",
    "kaynak": [
-    "https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8"
-   ]
-  },
-  {
-   "ad": "LEGO Channel",
-   "resim": "yemek",
-   "kaynak": [
-    "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
-   ]
+    "https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8",
+    "https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8"
+   ],
+   "logo": "https://images.pluto.tv/channels/664c94e80120f40008b860f0/featuredImage.jpg"
   },
   {
    "ad": "Pokémon",
    "resim": "doga",
    "kaynak": [
-    "https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8"
-   ]
+    "https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8",
+    "https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8"
+   ],
+   "logo": "https://images.pluto.tv/channels/6683cd71a1d7ad000866ec6a/featuredImage.jpg"
+  },
+  {
+   "ad": "LEGO Channel",
+   "resim": "yemek",
+   "kaynak": [
+    "https://dltiqboxjw21d.cloudfront.net/index.m3u8",
+    "https://dh18i7whff86v.cloudfront.net/index.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/zaCS2CXM5Gg/hq720.jpg"
   },
   {
    "ad": "Mr Bean Animated",
    "resim": "hayvan",
    "kaynak": [
-    "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8"
-   ]
+    "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8",
+    "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/QfUVOZwn8QM/hq720.jpg"
   },
   {
    "ad": "PBS Kids",
    "resim": "deniz",
    "kaynak": [
     "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/GvXWxGwG2Ts/hq720.jpg"
   }
  ],
  "arda": [
@@ -500,70 +590,87 @@
    "resim": "tepe",
    "kaynak": [
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/mobile_wifi_main_hd_abr_v2.m3u8"
-   ]
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/CBeebies_2023.svg/500px-CBeebies_2023.svg.png",
+   "zemin": "#3b1a78"
   },
   {
    "ad": "TRT Çocuk",
    "resim": "hayvan",
    "kaynak": [
     "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/3OdjUuz6xP8/hq720.jpg"
   },
   {
    "ad": "Smurf TV",
    "resim": "deniz",
    "kaynak": [
-    "https://d144py1prrd7ns.cloudfront.net/smrfe.m3u8"
-   ]
+    "https://d144py1prrd7ns.cloudfront.net/smrfe.m3u8",
+    "https://jmp2.uk/plu-68b5a97fc8ef6afa31138718.m3u8"
+   ],
+   "logo": "https://images.pluto.tv/channels/68b5a97fc8ef6afa31138718/featuredImage.jpg"
   },
   {
    "ad": "Tiny Pop",
    "resim": "uzay",
    "kaynak": [
-    "https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8"
-   ]
+    "https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8",
+    "https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist.m3u8"
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/Tiny_Pop_logo_2018.svg/500px-Tiny_Pop_logo_2018.svg.png",
+   "zemin": "#ffffff"
   },
   {
    "ad": "LEGO Channel",
    "resim": "yemek",
    "kaynak": [
-    "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
-   ]
+    "https://dltiqboxjw21d.cloudfront.net/index.m3u8",
+    "https://dh18i7whff86v.cloudfront.net/index.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/zaCS2CXM5Gg/hq720.jpg"
   },
   {
    "ad": "Pokémon",
    "resim": "doga",
    "kaynak": [
-    "https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8"
-   ]
+    "https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8",
+    "https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8"
+   ],
+   "logo": "https://images.pluto.tv/channels/6683cd71a1d7ad000866ec6a/featuredImage.jpg"
   },
   {
    "ad": "Sonic The Hedgehog",
    "resim": "uzay",
    "kaynak": [
     "https://d2f1o3sb3u36tf.cloudfront.net/master.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/_yocC5AIQ5M/hq720.jpg"
   },
   {
    "ad": "Mr Bean Animated",
    "resim": "hayvan",
    "kaynak": [
-    "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8"
-   ]
+    "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8",
+    "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/QfUVOZwn8QM/hq720.jpg"
   },
   {
    "ad": "PBS Kids",
    "resim": "deniz",
    "kaynak": [
     "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/GvXWxGwG2Ts/hq720.jpg"
   },
   {
    "ad": "Kartoon Channel!",
    "resim": "tepe",
    "kaynak": [
     "https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8"
-   ]
+   ],
+   "logo": "https://i.ytimg.com/vi/9LTpWA8ln3k/hq720.jpg"
   },
   {
    "ad": "HappyKids",

@@ -1,0 +1,875 @@
+{
+ "surum": 1,
+ "filmler": [
+  {
+   "id": "charade",
+   "ad": "Charade",
+   "sure": 113,
+   "tur": "Gerilim, romantik",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Kocası öldürülen bir kadın, Paris’te kayıp bir servetin peşindeki adamların hedefi olur. Ona yardım eden yabancının da sırları vardır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1963,
+   "oyuncu": "Cary Grant, Audrey Hepburn, Walter Matthau",
+   "yonetmen": "Stanley Donen",
+   "mp4": "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Charade_%281963_poster%29.jpg/500px-Charade_%281963_poster%29.jpg"
+  },
+  {
+   "id": "22vPYp9LxCk",
+   "ad": "Bullet to Beijing",
+   "sure": 105,
+   "tur": "Casusluk, gerilim",
+   "grup": [
+    "Gerilim",
+    "Aksiyon"
+   ],
+   "ozet": "Emekliye ayrılan ajan Harry Palmer, çalınan ölümcül bir silahın peşinde St. Petersburg’dan Pekin’e uzanan son bir göreve çıkar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1995,
+   "oyuncu": "Michael Caine, Jason Connery, Mia Sara",
+   "yonetmen": "George Mihalka",
+   "yt": "22vPYp9LxCk",
+   "genis": "https://i.ytimg.com/vi/22vPYp9LxCk/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/6/6f/Bullet_to_Beijing_FilmPoster.jpeg"
+  },
+  {
+   "id": "im6Cy6Cc2Oo",
+   "ad": "Minotaur",
+   "sure": 87,
+   "tur": "Macera, korku",
+   "grup": [
+    "Macera",
+    "Aksiyon"
+   ],
+   "ozet": "Köyünün gençleri her yıl canavara kurban verilir. Theo, sevdiğini bulmak için labirente kendi isteğiyle girer.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2006,
+   "oyuncu": "Tom Hardy, Michelle Van Der Water, Tony Todd",
+   "yonetmen": "Jonathan English",
+   "yt": "im6Cy6Cc2Oo",
+   "genis": "https://i.ytimg.com/vi/im6Cy6Cc2Oo/hq720.jpg"
+  },
+  {
+   "id": "eXPFCTYqCag",
+   "ad": "Halo 4: Forward Unto Dawn",
+   "sure": 91,
+   "tur": "Bilim kurgu, aksiyon",
+   "grup": [
+    "Bilim kurgu",
+    "Aksiyon"
+   ],
+   "ozet": "Genç asker adayı Lasky savaşın anlamını sorgularken okulu uzaylıların saldırısına uğrar. Yardıma Master Chief gelir.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2012,
+   "oyuncu": "Tom Green, Anna Popplewell",
+   "yonetmen": "Stewart Hendler",
+   "yt": "eXPFCTYqCag",
+   "genis": "https://i.ytimg.com/vi/eXPFCTYqCag/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/0/02/Halo4forwarduntodawn.png"
+  },
+  {
+   "id": "bopJV_Xk_Ls",
+   "ad": "A Birder’s Guide to Everything",
+   "sure": 86,
+   "tur": "Komedi, dram",
+   "grup": [
+    "Komedi",
+    "Dram"
+   ],
+   "ozet": "Kuş meraklısı 15 yaşındaki David, soyu tükendi sanılan bir ördeği gördüğüne inanır ve arkadaşlarıyla yola çıkar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2013,
+   "oyuncu": "Kodi Smit-McPhee, Ben Kingsley, Alex Wolff",
+   "yonetmen": "Rob Meyer",
+   "yt": "bopJV_Xk_Ls",
+   "genis": "https://i.ytimg.com/vi/bopJV_Xk_Ls/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/b/b6/A_Birders_Guide_to_Everything_Poster.jpg"
+  },
+  {
+   "id": "VZQmj6bH5cY",
+   "ad": "Monsters of Man",
+   "sure": 131,
+   "tur": "Bilim kurgu, aksiyon",
+   "grup": [
+    "Bilim kurgu",
+    "Aksiyon"
+   ],
+   "ozet": "Gizli bir askerî deneme için ormana bırakılan dört savaş robotu, orada bulunan gönüllü doktorların peşine düşer.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2020,
+   "oyuncu": "Neal McDonough, Brett Tutor",
+   "yonetmen": "Mark Toia",
+   "yt": "VZQmj6bH5cY",
+   "genis": "https://i.ytimg.com/vi/VZQmj6bH5cY/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/9/9d/Monsters_of_Man.jpg"
+  },
+  {
+   "id": "JP4jmxAkDcM",
+   "ad": "The Diary of Anne Frank",
+   "sure": 140,
+   "tur": "Tarihî dram",
+   "grup": [
+    "Dram"
+   ],
+   "ozet": "Amsterdam’da ailesiyle Nazilerden saklanan Anne Frank, iki yıl boyunca yaşadıklarını günlüğüne yazar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2009,
+   "oyuncu": "Ellie Kendrick, Iain Glen, Tamsin Greig",
+   "yonetmen": "Jon Jones",
+   "yt": "JP4jmxAkDcM",
+   "genis": "https://i.ytimg.com/vi/JP4jmxAkDcM/hq720.jpg"
+  },
+  {
+   "id": "Ldw3yqVs9zI",
+   "ad": "Java Heat",
+   "sure": 103,
+   "tur": "Aksiyon, gerilim",
+   "grup": [
+    "Aksiyon",
+    "Gerilim"
+   ],
+   "ozet": "Bir bombalı saldırıdan sonra Endonezyalı bir dedektif ile kimliğini saklayan bir Amerikalı birlikte iz sürer.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2013,
+   "oyuncu": "Kellan Lutz, Mickey Rourke, Ario Bayu",
+   "yonetmen": "Conor Allyn",
+   "yt": "Ldw3yqVs9zI",
+   "genis": "https://i.ytimg.com/vi/Ldw3yqVs9zI/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/f/f1/Java_Heat_film.jpg"
+  },
+  {
+   "id": "dQbw8NsZyJg",
+   "ad": "Love’s Kitchen",
+   "sure": 90,
+   "tur": "Romantik komedi",
+   "grup": [
+    "Komedi",
+    "Dram"
+   ],
+   "ozet": "Eşini kaybeden Londralı bir şef, köyde eski bir pub’ı devralıp hem mutfağını hem hayatını yeniden kurar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2011,
+   "oyuncu": "Dougray Scott, Claire Forlani",
+   "yonetmen": "James Hacking",
+   "yt": "dQbw8NsZyJg",
+   "genis": "https://i.ytimg.com/vi/dQbw8NsZyJg/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/2/23/Love%27s_Kitchen_FilmPoster.jpeg"
+  },
+  {
+   "id": "JsvMxNfgrHg",
+   "ad": "The Last Warrior",
+   "sure": 104,
+   "tur": "Aksiyon, tarihî",
+   "grup": [
+    "Aksiyon",
+    "Macera"
+   ],
+   "ozet": "Kaçırılan ailesini geri almak isteyen bir savaşçı, tehlikeli bir esirle birlikte bozkırın son İskitlerine doğru yola çıkar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2018,
+   "oyuncu": "Aleksey Faddeev, Aleksandr Kuznetsov",
+   "yonetmen": "Rustam Mosafir",
+   "yt": "JsvMxNfgrHg",
+   "genis": "https://i.ytimg.com/vi/JsvMxNfgrHg/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/9/9d/The_Scythian.jpg"
+  },
+  {
+   "id": "VwdoA0_t2vI",
+   "ad": "The Odyssey, 1. bölüm",
+   "sure": 91,
+   "tur": "Macera, mitoloji",
+   "grup": [
+    "Macera"
+   ],
+   "ozet": "Truva Savaşı’ndan dönen Odysseus, tanrıları kızdırınca evine giden yol yıllar süren bir maceraya dönüşür.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1997,
+   "oyuncu": "Armand Assante, Greta Scacchi, Isabella Rossellini",
+   "yonetmen": "Andrei Konchalovsky",
+   "yt": "VwdoA0_t2vI",
+   "genis": "https://i.ytimg.com/vi/VwdoA0_t2vI/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/6/6e/Odyssey_NBC.jpg"
+  },
+  {
+   "id": "boDSpqQ1zr8",
+   "ad": "The Odyssey, 2. bölüm",
+   "sure": 92,
+   "tur": "Macera, mitoloji",
+   "grup": [
+    "Macera"
+   ],
+   "ozet": "Odysseus canavarları ve büyücüleri geride bırakıp evine yaklaşır. Orada karısının peşindeki talipler onu beklemektedir.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1997,
+   "oyuncu": "Armand Assante, Greta Scacchi, Isabella Rossellini",
+   "yonetmen": "Andrei Konchalovsky",
+   "yt": "boDSpqQ1zr8",
+   "genis": "https://i.ytimg.com/vi/boDSpqQ1zr8/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/6/6e/Odyssey_NBC.jpg"
+  },
+  {
+   "id": "wgBnLO4Pnb0",
+   "ad": "Saturn 3",
+   "sure": 87,
+   "tur": "Bilim kurgu, gerilim",
+   "grup": [
+    "Bilim kurgu",
+    "Gerilim"
+   ],
+   "ozet": "Satürn’ün uydusunda baş başa yaşayan bir çiftin huzuru, tehlikeli bir subayın getirdiği dev robotla bozulur.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1980,
+   "oyuncu": "Farrah Fawcett, Kirk Douglas, Harvey Keitel",
+   "yonetmen": "Stanley Donen",
+   "yt": "wgBnLO4Pnb0",
+   "genis": "https://i.ytimg.com/vi/wgBnLO4Pnb0/hqdefault.jpg"
+  },
+  {
+   "id": "OGiG7zyBJts",
+   "ad": "Spiral",
+   "sure": 91,
+   "tur": "Psikolojik gerilim",
+   "grup": [
+    "Gerilim",
+    "Dram"
+   ],
+   "ozet": "İçine kapanık bir ressam, resmini yaptığı iş arkadaşına yaklaştıkça karanlık geçmişi de su yüzüne çıkar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2007,
+   "oyuncu": "Joel David Moore, Amber Tamblyn, Zachary Levi",
+   "yonetmen": "Adam Green, Joel David Moore",
+   "yt": "OGiG7zyBJts",
+   "genis": "https://i.ytimg.com/vi/OGiG7zyBJts/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/6/6b/Spiralposter.jpg"
+  },
+  {
+   "id": "ra0vF8YSvps",
+   "ad": "Rendel",
+   "sure": 105,
+   "tur": "Aksiyon, süper kahraman",
+   "grup": [
+    "Aksiyon"
+   ],
+   "ozet": "Ailesini kaybeden bir adam, maskeli Rendel olup tehlikeli bir aşının arkasındaki suç örgütüne savaş açar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2017,
+   "oyuncu": "Kristofer Gummerus, Rami Rusinen, Matti Onnismaa",
+   "yonetmen": "Jesse Haaja",
+   "yt": "ra0vF8YSvps",
+   "genis": "https://i.ytimg.com/vi/ra0vF8YSvps/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/f/fc/Rendel_Theatrical_Release_Poster.jpg"
+  },
+  {
+   "id": "OIG-xG6VC2Y",
+   "ad": "The Cleaner",
+   "sure": 88,
+   "tur": "Suç, gerilim",
+   "grup": [
+    "Gerilim",
+    "Dram"
+   ],
+   "ozet": "Ev temizliği yapan Buck, bir müşterisinin kayıp oğlunu aramayı kabul edince başını büyük belaya sokar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2021,
+   "oyuncu": "King Orba, Luke Wilson, Lynda Carter",
+   "yonetmen": "Erin Elders",
+   "yt": "OIG-xG6VC2Y",
+   "genis": "https://i.ytimg.com/vi/OIG-xG6VC2Y/hqdefault.jpg"
+  },
+  {
+   "id": "1pRaO-ua1Ek",
+   "ad": "Exit Speed",
+   "sure": 90,
+   "tur": "Aksiyon, gerilim",
+   "grup": [
+    "Aksiyon",
+    "Gerilim"
+   ],
+   "ozet": "Noel gecesi otobüsleri yoldan çıkan on yabancı, ıssız bir hurdalıkta motosikletli bir çeteye karşı direnir.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2008,
+   "oyuncu": "Desmond Harrington, Lea Thompson, Fred Ward",
+   "yonetmen": "Scott Ziehl",
+   "yt": "1pRaO-ua1Ek",
+   "genis": "https://i.ytimg.com/vi/1pRaO-ua1Ek/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/4/4a/Exit_speed_poster.jpg"
+  },
+  {
+   "id": "tIzNcCg9uRU",
+   "ad": "Lockdown: 2025",
+   "sure": 90,
+   "tur": "Bilim kurgu, gerilim",
+   "grup": [
+    "Bilim kurgu",
+    "Gerilim"
+   ],
+   "ozet": "Çok bulaşıcı bir virüs yayılınca hükümet sert önlemler alır ve insanlar içeride kapalı kalır.",
+   "kim": [
+    "yet"
+   ],
+   "yt": "tIzNcCg9uRU",
+   "genis": "https://i.ytimg.com/vi/tIzNcCg9uRU/hq720.jpg"
+  },
+  {
+   "id": "3Eh7dVNKWNU",
+   "ad": "Marvelous and the Black Hole",
+   "sure": 81,
+   "tur": "Komedi, dram",
+   "grup": [
+    "Komedi",
+    "Dram"
+   ],
+   "ozet": "Öfkeli bir genç kız, huysuz bir çocuk sihirbazıyla arkadaş olur ve ailesindeki acıyla baş etmeyi öğrenir.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2021,
+   "oyuncu": "Miya Cech, Rhea Perlman",
+   "yonetmen": "Kate Tsang",
+   "yt": "3Eh7dVNKWNU",
+   "genis": "https://i.ytimg.com/vi/3Eh7dVNKWNU/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/3/33/Marvelous_and_the_Black_Hole_Poster.jpg"
+  },
+  {
+   "id": "76aSjLj_Qqc",
+   "ad": "Alice in Wonderland",
+   "sure": 133,
+   "tur": "Fantastik, aile",
+   "grup": [
+    "Aile",
+    "Macera"
+   ],
+   "ozet": "Tavşan deliğinden düşen Alice, konuşan hayvanlar ve tuhaf kurallarla dolu Harikalar Diyarı’nda evin yolunu arar.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 1999,
+   "oyuncu": "Tina Majorino, Ben Kingsley, Whoopi Goldberg, Martin Short",
+   "yonetmen": "Nick Willing",
+   "yt": "76aSjLj_Qqc",
+   "genis": "https://i.ytimg.com/vi/76aSjLj_Qqc/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/b/b8/AliceInWonderland1999.jpg"
+  },
+  {
+   "id": "oWMJSl_ARSA",
+   "ad": "The Canterville Ghost",
+   "sure": 91,
+   "tur": "Fantastik, aile",
+   "grup": [
+    "Aile",
+    "Komedi"
+   ],
+   "ozet": "İngiltere’de bir şatoya taşınan genç kız, yüzyıllardır orada dolaşan hayaletle arkadaş olur ve ona yardım eder.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 1996,
+   "oyuncu": "Patrick Stewart, Neve Campbell",
+   "yonetmen": "Sydney Macartney",
+   "yt": "oWMJSl_ARSA",
+   "genis": "https://i.ytimg.com/vi/oWMJSl_ARSA/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/f/fa/The_Canterville_Ghost_%281996%29_poster.jpg"
+  },
+  {
+   "id": "vAnDh2U0_80",
+   "ad": "20,000 Leagues Under the Sea",
+   "sure": 94,
+   "tur": "Macera, aile",
+   "grup": [
+    "Aile",
+    "Macera"
+   ],
+   "ozet": "Deniz canavarının peşine düşen bir bilim insanı ve kızı, kendilerini Kaptan Nemo’nun denizaltısında bulur.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 1997,
+   "oyuncu": "Ben Cross, Richard Crenna, Julie Cox",
+   "yonetmen": "Michael Anderson",
+   "yt": "vAnDh2U0_80",
+   "genis": "https://i.ytimg.com/vi/vAnDh2U0_80/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/6/61/20%2C000_leagues_hallmark.jpg"
+  },
+  {
+   "id": "qDd3Wuliw3E",
+   "ad": "Call of the Wild",
+   "sure": 97,
+   "tur": "Macera, aile",
+   "grup": [
+    "Aile",
+    "Macera"
+   ],
+   "ozet": "Altın aramak için Yukon’a giden bir genç, Buck adlı cesur köpekle sıkı bir dostluk kurar.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 1993,
+   "oyuncu": "Rick Schroder, Mia Sara",
+   "yonetmen": "Michael Toshiyuki Uno",
+   "yt": "qDd3Wuliw3E",
+   "genis": "https://i.ytimg.com/vi/qDd3Wuliw3E/hq720.jpg"
+  },
+  {
+   "id": "GqoNVON_ono",
+   "ad": "Jack and the Beanstalk",
+   "sure": 94,
+   "tur": "Fantastik, aile",
+   "grup": [
+    "Aile",
+    "Komedi"
+   ],
+   "ozet": "Jack, sihirli fasulye sırığına tırmanır ve sihirli bir arp olan küçük kızı devden kurtarmaya çalışır.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 2009,
+   "oyuncu": "Colin Ford, Chloë Grace Moretz, Christopher Lloyd",
+   "yonetmen": "Gary J. Tunnicliffe",
+   "yt": "GqoNVON_ono",
+   "genis": "https://i.ytimg.com/vi/GqoNVON_ono/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/5/56/Jack_and_the_Beanstalk_%282009_film%29.jpg"
+  },
+  {
+   "id": "hZf6pQbm028",
+   "ad": "Miracle Dogs",
+   "sure": 94,
+   "tur": "Aile, dram",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Hastalığı yenen bir köpek ile sahibi, hastanedeki insanlara da umut olur.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 2003,
+   "oyuncu": "Stacy Keach, Rue McClanahan, Kate Jackson",
+   "yonetmen": "Craig Clyde",
+   "yt": "hZf6pQbm028",
+   "genis": "https://i.ytimg.com/vi/hZf6pQbm028/hq720.jpg"
+  },
+  {
+   "id": "fIhM9MiEN50",
+   "ad": "Daddy Daughter Trip",
+   "sure": 96,
+   "tur": "Komedi, aile",
+   "grup": [
+    "Aile",
+    "Komedi"
+   ],
+   "ozet": "Parası olmayan ama hayali bol bir mucit baba, küçük kızını unutulmaz bir bahar tatiline çıkarır.",
+   "kim": [
+    "yet",
+    "kiz"
+   ],
+   "yil": 2022,
+   "oyuncu": "Rob Schneider, Miranda Scarlett Schneider",
+   "yonetmen": "Rob Schneider",
+   "yt": "fIhM9MiEN50",
+   "genis": "https://i.ytimg.com/vi/fIhM9MiEN50/hq720.jpg",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/0/02/Daddy_Daughter_Trip_poster.png"
+  },
+  {
+   "id": "gulliver-s-travels",
+   "ad": "Gulliver’s Travels",
+   "sure": 76,
+   "tur": "Çizgi film, macera",
+   "grup": [
+    "Aile",
+    "Klasik"
+   ],
+   "ozet": "Fırtınada kıyıya vuran Gulliver, minik insanların ülkesinde uyanır ve iki krallığı barıştırmaya çalışır.",
+   "kim": [
+    "kiz",
+    "ogul"
+   ],
+   "yil": 1939,
+   "yonetmen": "Dave Fleischer",
+   "mp4": "https://archive.org/download/GulliversTravels720p_652/GulliversTravels.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gullivers_travel_poster_3.jpg/500px-Gullivers_travel_poster_3.jpg"
+  },
+  {
+   "id": "aqz-KE-bpKQ",
+   "ad": "Big Buck Bunny",
+   "sure": 10,
+   "tur": "Çizgi film, komedi",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "İyi kalpli kocaman bir tavşan, kelebekleri rahatsız eden üç yaramaza ders verir.",
+   "kim": [
+    "kiz",
+    "ogul"
+   ],
+   "yil": 2008,
+   "yonetmen": "Sacha Goedegebure",
+   "yt": "aqz-KE-bpKQ",
+   "genis": "https://i.ytimg.com/vi/aqz-KE-bpKQ/hq720.jpg",
+   "mp4": "https://archive.org/download/BigBuckBunnyFULLHD60FPS/Big%20Buck%20Bunny%20-%20FULL%20HD%2060FPS.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "u9lj-c29dxI",
+   "ad": "Wing It!",
+   "sure": 4,
+   "tur": "Çizgi film, komedi",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Kedi ile köpek, evde yaptıkları uzay gemisiyle havalanmaya çalışır. İkisinin de planı farklıdır.",
+   "kim": [
+    "kiz",
+    "ogul"
+   ],
+   "yil": 2023,
+   "yonetmen": "Rik Schutte",
+   "yt": "u9lj-c29dxI",
+   "genis": "https://i.ytimg.com/vi/u9lj-c29dxI/hq720.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "SkVqJ1SGeL0",
+   "ad": "Caminandes: Llamigos",
+   "sure": 3,
+   "tur": "Çizgi film, komedi",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Koro adlı lama, soğuk bir kış günü lezzetli meyveler için inatçı bir penguenle yarışır.",
+   "kim": [
+    "kiz",
+    "ogul"
+   ],
+   "yil": 2016,
+   "yonetmen": "Pablo Vazquez",
+   "yt": "SkVqJ1SGeL0",
+   "genis": "https://i.ytimg.com/vi/SkVqJ1SGeL0/hq720.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "WhWc3b3KhnY",
+   "ad": "Spring",
+   "sure": 8,
+   "tur": "Çizgi film, fantastik",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Bir çoban kız ve köpeği, baharı getirmek için eski ruhlarla karşılaşır.",
+   "kim": [
+    "kiz",
+    "ogul"
+   ],
+   "yil": 2019,
+   "yonetmen": "Andy Goralczyk",
+   "yt": "WhWc3b3KhnY",
+   "genis": "https://i.ytimg.com/vi/WhWc3b3KhnY/hq720.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "mN0zPOpADL4",
+   "ad": "Agent 327",
+   "sure": 4,
+   "tur": "Çizgi film, casusluk",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Gizli ajan 327, bir berber dükkânında ipucu ararken tuzağa düşer.",
+   "kim": [
+    "kiz"
+   ],
+   "yil": 2017,
+   "yonetmen": "Hjalti Hjalmarsson, Colin Levy",
+   "yt": "mN0zPOpADL4",
+   "genis": "https://i.ytimg.com/vi/mN0zPOpADL4/hq720.jpg"
+  },
+  {
+   "id": "PVGeM40dABA",
+   "ad": "Coffee Run",
+   "sure": 3,
+   "tur": "Çizgi film",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Kahvesinin peşinden koşan bir kız, eski bir arkadaşlığın anılarının içinden geçer.",
+   "kim": [
+    "kiz"
+   ],
+   "yil": 2020,
+   "yonetmen": "Hjalti Hjalmarsson",
+   "yt": "PVGeM40dABA",
+   "genis": "https://i.ytimg.com/vi/PVGeM40dABA/hq720.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "UXqq0ZvbOnk",
+   "ad": "Charge",
+   "sure": 4,
+   "tur": "Bilim kurgu, kısa film",
+   "grup": [
+    "Bilim kurgu"
+   ],
+   "ozet": "Enerjinin bittiği bir gelecekte yaşlı bir adam, robotların koruduğu fabrikaya pil çalmaya girer.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2022,
+   "yonetmen": "Hjalti Hjalmarsson",
+   "yt": "UXqq0ZvbOnk",
+   "genis": "https://i.ytimg.com/vi/UXqq0ZvbOnk/hq720.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "R6MlUcmOul8",
+   "ad": "Tears of Steel",
+   "sure": 12,
+   "tur": "Bilim kurgu, kısa film",
+   "grup": [
+    "Bilim kurgu"
+   ],
+   "ozet": "Amsterdam’da bir grup savaşçı ve bilim insanı, dünyayı robotlardan kurtarmak için geçmişten bir anıyı canlandırır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2012,
+   "oyuncu": "Derek de Lint, Sergio Hasselbaink",
+   "yonetmen": "Ian Hubert",
+   "yt": "R6MlUcmOul8",
+   "genis": "https://i.ytimg.com/vi/R6MlUcmOul8/hq720.jpg",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tos-poster.png/500px-Tos-poster.png"
+  },
+  {
+   "id": "his-girl-friday",
+   "ad": "His Girl Friday",
+   "sure": 92,
+   "tur": "Komedi",
+   "grup": [
+    "Klasik",
+    "Komedi"
+   ],
+   "ozet": "Bir gazete yöneticisi, işi bırakıp evlenmek isteyen eski karısını son bir büyük haberle yanında tutmaya çalışır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1940,
+   "oyuncu": "Cary Grant, Rosalind Russell",
+   "yonetmen": "Howard Hawks",
+   "mp4": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/His_Girl_Friday_%281940_poster%29_crop.jpg/500px-His_Girl_Friday_%281940_poster%29_crop.jpg"
+  },
+  {
+   "id": "night-of-the-living-dead",
+   "ad": "Night of the Living Dead",
+   "sure": 96,
+   "tur": "Korku",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Dirilen ölülerden kaçan yedi kişi, ıssız bir çiftlik evinde sabahı çıkarmaya çalışır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1968,
+   "oyuncu": "Duane Jones, Judith O’Dea",
+   "yonetmen": "George A. Romero",
+   "mp4": "https://archive.org/download/night_of_the_living_dead_dvd/Night.mp4",
+   "afis": "https://upload.wikimedia.org/wikipedia/en/9/91/Night_of_the_Living_Dead_%281968%29_poster.jpg"
+  },
+  {
+   "id": "house-on-haunted-hill",
+   "ad": "House on Haunted Hill",
+   "sure": 75,
+   "tur": "Korku",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Zengin bir adam, perili evinde bir gece kalmayı başaran beş kişiye on bin dolar vereceğini söyler.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1959,
+   "oyuncu": "Vincent Price, Carol Ohmart",
+   "yonetmen": "William Castle",
+   "mp4": "https://archive.org/download/The_House_On_Haunted_Hill/The_House_On_Haunted_Hill.mp4"
+  },
+  {
+   "id": "carnival-of-souls",
+   "ad": "Carnival of Souls",
+   "sure": 83,
+   "tur": "Korku",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Bir kazadan sağ çıkan orgcu yeni bir şehre taşınır. Terk edilmiş bir lunapark onu kendine çeker.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1962,
+   "oyuncu": "Candace Hilligoss, Sidney Berger",
+   "yonetmen": "Herk Harvey",
+   "mp4": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Carnival_of_Souls_one-sheet.jpg/500px-Carnival_of_Souls_one-sheet.jpg"
+  },
+  {
+   "id": "d-o-a-",
+   "ad": "D.O.A.",
+   "sure": 83,
+   "tur": "Suç, gerilim",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Zehirlendiğini öğrenen bir adam, kalan kısa zamanında katilini bulmaya çalışır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1950,
+   "oyuncu": "Edmond O’Brien, Pamela Britton",
+   "yonetmen": "Rudolph Maté",
+   "mp4": "https://archive.org/download/doa_1949/doa_1949.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/D.O.A._%281950_poster%29.jpg/500px-D.O.A._%281950_poster%29.jpg"
+  },
+  {
+   "id": "the-little-shop-of-horrors",
+   "ad": "The Little Shop of Horrors",
+   "sure": 72,
+   "tur": "Komedi, korku",
+   "grup": [
+    "Klasik",
+    "Komedi"
+   ],
+   "ozet": "Sakar bir çiçekçi çırağı, büyüttüğü tuhaf bitkinin insan etiyle beslendiğini fark eder.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1960,
+   "oyuncu": "Jonathan Haze, Jackie Joseph, Jack Nicholson",
+   "yonetmen": "Roger Corman",
+   "mp4": "https://archive.org/download/The.Little.Shop.of.Horrors.60/The.Little.Shop.of.Horrors.60.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Little_Shop_of_Horrors_%281960%29_-_Half-Sheet_poster.webp/500px-The_Little_Shop_of_Horrors_%281960%29_-_Half-Sheet_poster.webp"
+  },
+  {
+   "id": "the-general",
+   "ad": "The General",
+   "sure": 79,
+   "tur": "Komedi, macera, sessiz",
+   "grup": [
+    "Klasik",
+    "Komedi",
+    "Macera"
+   ],
+   "ozet": "Bir makinist, çalınan lokomotifini ve içindeki sevgilisini geri almak için düşman hattına girer.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1926,
+   "oyuncu": "Buster Keaton, Marion Mack",
+   "yonetmen": "Buster Keaton, Clyde Bruckman",
+   "mp4": "https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/500px-The_General_%281926%29_-_Movie_Poster_2.png",
+   "sozsuz": true
+  },
+  {
+   "id": "nosferatu",
+   "ad": "Nosferatu",
+   "sure": 92,
+   "tur": "Korku, sessiz",
+   "grup": [
+    "Klasik",
+    "Gerilim"
+   ],
+   "ozet": "Genç bir emlakçı, ev almak isteyen gizemli bir kontun şatosuna gider ve başına büyük bir bela açar.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 1922,
+   "oyuncu": "Max Schreck, Greta Schröder",
+   "yonetmen": "F. W. Murnau",
+   "mp4": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/500px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
+   "sozsuz": true
+  },
+  {
+   "id": "sita-sings-the-blues",
+   "ad": "Sita Sings the Blues",
+   "sure": 82,
+   "tur": "Animasyon, müzikal",
+   "grup": [
+    "Komedi",
+    "Dram"
+   ],
+   "ozet": "Yönetmen kendi ayrılığını, Hint destanı Ramayana’daki Sita’nın hikâyesi ve 1920’lerin cazıyla anlatır.",
+   "kim": [
+    "yet"
+   ],
+   "yil": 2008,
+   "oyuncu": "Annette Hanshaw, Nina Paley",
+   "yonetmen": "Nina Paley",
+   "mp4": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_large.mp4",
+   "afis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sita_STB_Poster_Agni_A2.png/500px-Sita_STB_Poster_Agni_A2.png"
+  },
+  {
+   "id": "QxurM2tMZR4",
+   "ad": "Snow Paws",
+   "sure": 82,
+   "tur": "Aile, Noel",
+   "grup": [
+    "Aile"
+   ],
+   "ozet": "Zihin okuyabilen yavru bir köpeğin peşine CIA düşer. Ona sahip çıkan aile Noel’i kurtarmaya çalışır.",
+   "kim": [
+    "yet",
+    "kiz",
+    "ogul"
+   ],
+   "yt": "QxurM2tMZR4",
+   "genis": "https://i.ytimg.com/vi/QxurM2tMZR4/hq720.jpg"
+  }
+ ]
+}
