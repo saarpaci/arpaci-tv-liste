@@ -1,0 +1,19 @@
+name: Film arama
+on:
+  workflow_dispatch:
+    inputs:
+      kanallar: { required: true }
+permissions:
+  contents: write
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 filmbul.py ${KANALLAR}
+        env: { KANALLAR: "${{ inputs.kanallar }}" }
+      - run: |
+          mkdir /tmp/c && cp bulunan.json /tmp/c && cd /tmp/c && git init -qb bulunan && git add .
+          git -c user.name=arama -c user.email=a@users.noreply.github.com commit -qm "Bulunan filmler"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bulunan
