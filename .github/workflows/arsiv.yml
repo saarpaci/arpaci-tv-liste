@@ -1,0 +1,17 @@
+name: Arşiv arama
+on:
+  workflow_dispatch:
+    inputs:
+      filmler: { required: true }
+      videolar: { required: false }
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 arsiv.py "$F"
+        env: { F: "${{ inputs.filmler }}" }
+      - run: |
+          for i in $V; do echo "OE $i $(curl -s "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=$i" | cut -c1-150)"; done
+        env: { V: "${{ inputs.videolar }}" }
