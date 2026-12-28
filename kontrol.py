@@ -4,8 +4,16 @@ from concurrent.futures import ThreadPoolExecutor
 UA = {'User-Agent': 'Mozilla/5.0 (Linux; Android 12; TV) AppleWebKit/537.36 Chrome/120 Safari/537.36'}
 
 def al(u, n=300000):
-    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=15) as r:
-        return r.read(n), r.geturl()
+    # Bazı sunucular bağlantıyı açık tutup yavaş yavaş gönderir; toplam süre 20 sn'yi geçemez
+    bit = time.time() + 20
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=10) as r:
+        b = b''
+        while len(b) < n:
+            p = r.read1(65536)
+            if not p: break
+            b += p
+            if time.time() > bit: raise TimeoutError('çok yavaş')
+        return b, r.geturl()
 
 def medya(u):
     m, son = al(u); m = m.decode('utf-8', 'ignore')
@@ -47,5 +55,6 @@ for p in ('ada', 'arda'):
         for i, u in enumerate(x['kaynak']): is_[f"{p} / {x['ad']} [{i+1}]"] = u
 try: is_.update({'aday / ' + a: u for a, u in json.load(open('adaylar.json', encoding='utf-8')).items()})
 except FileNotFoundError: pass
-with ThreadPoolExecutor(24) as h: s = list(h.map(bak, is_.items()))
-for a, d, n, u in sorted(s, key=lambda x: (x[1] == 'canlı', x[0])): print(f'{d:10} | {a} | {n}')
+def yaz(kv):
+    a, d, n, u = bak(kv); print(f'{d:10} | {a} | {n}', flush=True)
+with ThreadPoolExecutor(24) as h: list(h.map(yaz, is_.items()))

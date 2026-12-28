@@ -1,0 +1,13 @@
+name: YouTube listesi
+on:
+  workflow_dispatch:
+    inputs:
+      kanallar: { required: true }
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 youtube.py ${KANALLAR}
+        env: { KANALLAR: "${{ inputs.kanallar }}" }
