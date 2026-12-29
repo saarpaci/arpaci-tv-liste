@@ -1,0 +1,14 @@
+name: Film adayları ve IMDb puanı
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  aday:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 aday.py
+      - run: |
+          mkdir /tmp/c && cp aday.json /tmp/c && cd /tmp/c && git init -qb bulunan && git add .
+          git -c user.name=arama -c user.email=a@users.noreply.github.com commit -qm "Adaylar"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bulunan
