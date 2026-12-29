@@ -1,13 +1,14 @@
 name: Film adayları ve IMDb puanı
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { betik: { required: false } } } }
 permissions: { contents: write }
 jobs:
   aday:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env: { B: "${{ inputs.betik }}" }
     steps:
       - uses: actions/checkout@v4
-      - run: python3 aday.py
+      - run: python3 ${B:-aday}.py
       - run: |
           mkdir /tmp/c && cp aday.json /tmp/c && cd /tmp/c && git init -qb bulunan && git add .
           git -c user.name=arama -c user.email=a@users.noreply.github.com commit -qm "Adaylar"
