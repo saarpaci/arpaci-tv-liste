@@ -1,5 +1,5 @@
 {
- "surum": 3,
+ "surum": 4,
  "gruplar": [
   {
    "ad": "Türkiye",
@@ -417,52 +417,12 @@
  ],
  "ada": [
   {
-   "ad": "Avatar",
-   "resim": "doga",
-   "kaynak": [
-    "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
-   ],
-   "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/featuredImage.jpg"
-  },
-  {
-   "ad": "Sabrina",
-   "resim": "uzay",
-   "kaynak": [
-    "https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8"
-   ],
-   "logo": "https://images.pluto.tv/channels/66276091cee0d900085fe053/featuredImage.jpg"
-  },
-  {
-   "ad": "Sister Sister",
-   "resim": "tepe",
-   "kaynak": [
-    "https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8"
-   ],
-   "logo": "https://images.pluto.tv/channels/6695294632e25300084bb61b/featuredImage.jpg"
-  },
-  {
-   "ad": "Brat TV",
-   "resim": "yemek",
-   "kaynak": [
-    "https://brat-samsung-us.amagi.tv/playlist.m3u8"
-   ],
-   "logo": "https://i.ytimg.com/vi/dZk7i4lwUP4/hq720.jpg"
-  },
-  {
    "ad": "Dennis & Gnasher",
    "resim": "hayvan",
    "kaynak": [
     "https://d1upcw8nab85tc.cloudfront.net/dngn.m3u8"
    ],
    "logo": "https://i.ytimg.com/vi/OLkhWI24L4c/hq720.jpg"
-  },
-  {
-   "ad": "Barbie and Friends",
-   "resim": "tepe",
-   "kaynak": [
-    "https://d1xqdnwy1bo05f.cloudfront.net/barb.m3u8"
-   ],
-   "logo": "https://i.ytimg.com/vi/dP4jRC6cq3c/hq720.jpg"
   },
   {
    "ad": "Mark Rober",
@@ -549,15 +509,6 @@
    "logo": "https://images.pluto.tv/channels/664c94e80120f40008b860f0/featuredImage.jpg"
   },
   {
-   "ad": "Pokémon",
-   "resim": "doga",
-   "kaynak": [
-    "https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8",
-    "https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8"
-   ],
-   "logo": "https://images.pluto.tv/channels/6683cd71a1d7ad000866ec6a/featuredImage.jpg"
-  },
-  {
    "ad": "LEGO Channel",
    "resim": "yemek",
    "kaynak": [
@@ -565,15 +516,6 @@
     "https://dh18i7whff86v.cloudfront.net/index.m3u8"
    ],
    "logo": "https://i.ytimg.com/vi/zaCS2CXM5Gg/hq720.jpg"
-  },
-  {
-   "ad": "Mr Bean Animated",
-   "resim": "hayvan",
-   "kaynak": [
-    "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8",
-    "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8"
-   ],
-   "logo": "https://i.ytimg.com/vi/QfUVOZwn8QM/hq720.jpg"
   },
   {
    "ad": "PBS Kids",
