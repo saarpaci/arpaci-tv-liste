@@ -1,5 +1,5 @@
 {
- "surum": 4,
+ "surum": 5,
  "gruplar": [
   {
    "ad": "Türkiye",
@@ -417,6 +417,71 @@
  ],
  "ada": [
   {
+   "ad": "Ninja Kidz",
+   "resim": "hayvan",
+   "kaynak": [
+    "https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8",
+    "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8",
+    "https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/PHffaHyhmLU/hq720.jpg"
+  },
+  {
+   "ad": "The Royalty Family",
+   "resim": "tepe",
+   "kaynak": [
+    "https://6e346ea5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUm95YWx0eUZhbWlseV9ITFM/playlist.m3u8"
+   ]
+  },
+  {
+   "ad": "Ben Azelart",
+   "resim": "uzay",
+   "kaynak": [
+    "https://424e6d3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQmVuQXplbGFydF9ITFM/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/8NiDWR3yJM4/hq720.jpg"
+  },
+  {
+   "ad": "FGTeeV",
+   "resim": "hayvan",
+   "kaynak": [
+    "https://amg00285-amg00285c4-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00285-amg00285c4-amgplt0022/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/LIqE9ZvBqKc/hq720.jpg"
+  },
+  {
+   "ad": "America's Got Talent",
+   "resim": "uzay",
+   "kaynak": [
+    "https://d2mexh8isep4mf.cloudfront.net/AmericasGotTalent_GB.m3u8",
+    "https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/QnzccslFnHk/hq720.jpg"
+  },
+  {
+   "ad": "Challenge Accepted",
+   "resim": "doga",
+   "kaynak": [
+    "https://d1vy897y7cwgcv.cloudfront.net/playlist.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/d0ToYlfhkoI/hq720.jpg"
+  },
+  {
+   "ad": "American Ninja Warrior",
+   "resim": "tepe",
+   "kaynak": [
+    "https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8"
+   ],
+   "logo": "https://i.ytimg.com/vi/9pR8kpVsMss/hq720.jpg"
+  },
+  {
+   "ad": "Just for Laughs Gags",
+   "resim": "yemek",
+   "kaynak": [
+    "https://dzmydakq7xf9n.cloudfront.net/playlist.m3u8"
+   ]
+  },
+  {
    "ad": "Dennis & Gnasher",
    "resim": "hayvan",
    "kaynak": [
@@ -481,14 +546,6 @@
     "https://d1uoaa28av70en.cloudfront.net/playlist.m3u8"
    ],
    "logo": "https://i.ytimg.com/vi/hUYP14z7zOQ/hq720.jpg"
-  },
-  {
-   "ad": "Ninja Kidz",
-   "resim": "hayvan",
-   "kaynak": [
-    "https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8"
-   ],
-   "logo": "https://i.ytimg.com/vi/PHffaHyhmLU/hq720.jpg"
   },
   {
    "ad": "CBBC",
@@ -619,6 +676,131 @@
    "resim": "hayvan",
    "kaynak": [
     "https://dil9xdvretp0f.cloudfront.net/index.m3u8"
+   ]
+  }
+ ],
+ "ozel": [
+  {
+   "kim": "ada",
+   "ad": "Salish TV",
+   "resim": "tepe",
+   "logo": "https://i.ytimg.com/vi/46VcACEcuEY/hq720.jpg",
+   "yt": [
+    "Zri0dM9oYEg",
+    "sT38ZtCWgqw",
+    "lCQFqA4HTDQ",
+    "92JAjCPRbXE",
+    "46VcACEcuEY",
+    "OAIEYVX7TOI",
+    "qL8AB1svAB8",
+    "3UmOl6IPyQw",
+    "FQ9YkllNOnY",
+    "9OSuhIHrVgI",
+    "ahgPNy17SAU",
+    "lU1_rLd0SNI",
+    "c8jCquu10UI",
+    "yHwly0U6l8s",
+    "LznzElgHjG0",
+    "WG6l65fGMn4",
+    "ObNig-0DPO8",
+    "6kDiIyKF-3k",
+    "NxfVb1oeLpg",
+    "ABTQgl5tKp0",
+    "-W5M09Td3Tk",
+    "JMDQme5qDsA",
+    "mD0CeLwdWaI",
+    "aBcecGijUd4",
+    "xRDyUehgvIY",
+    "gVGzE077iFs",
+    "Q9T1XHHcz6Q",
+    "8PAW2_j8vPQ",
+    "2XSY6L6asDs",
+    "DTcVjuiV6Jo",
+    "pvqwkdOPGS0",
+    "ItDnz_hW9Sw",
+    "CNUU-Uq-gqs",
+    "Y2JzBV3Epl4",
+    "gBFOFzMzNjc",
+    "1FPJxGYElBo",
+    "sNjMajr2kdQ",
+    "5PmEkNxwOs0",
+    "Ld4VQrUYd08",
+    "912-R9SppzU",
+    "zI3HnQMKtMY",
+    "Dr1-Jhr22jc",
+    "2G87uyT2cwY",
+    "RdG4h9g5MCE",
+    "27OE6OZzi_c",
+    "ZXB5nC1TgZo",
+    "YBk4FgzLnzY",
+    "_njm8mdRpq0",
+    "YPkS9f0WfE0",
+    "G0h_-seyrIQ",
+    "QU5YCoqLev4",
+    "DeUay9mljOA",
+    "a0AtIPjDcOg",
+    "S8XxN1sfd3Q",
+    "5lCSOH4xj-4",
+    "3h-nCUzRcBY",
+    "jxHJndEKIew",
+    "SaWRKSpMurY",
+    "cEB9Y3rAC4E",
+    "locvWmtZ6pg",
+    "wbr3Cr5Tg8w",
+    "lsKOY8b15Sg",
+    "-LooUJlcdjU",
+    "ELZNfgG4Iq4",
+    "fmILonOGUoE",
+    "prHLZOFP2Fw",
+    "sic_A9CZxzw",
+    "9IdXa-BWssg",
+    "0X2Bno5ehig",
+    "l7dzf4eFeAc",
+    "PxM89TOiNcQ",
+    "QaF1r2qdV_E",
+    "5B7hEY7z194",
+    "F5njPH3jHHA",
+    "AIGxl8c02lM",
+    "omX4HNf6eB4",
+    "mkgTZ6YorkE",
+    "-eRZXgOlKyw",
+    "FEgD8kBywsQ",
+    "F8rhHf-Q23c",
+    "68UdNKiljq4",
+    "DqCtwpT1Z50",
+    "HEOlk36wa34",
+    "XG1wg3ELG9w",
+    "JwtDtF3DHYQ",
+    "lsgHqFbSfLg",
+    "byCGd7yZ2zc",
+    "3g-qml3fIio",
+    "lE9dYGzs3RQ",
+    "lIX-AzqQuKk",
+    "P-jE6P8iBQg",
+    "XGiv1gPrBtA",
+    "-z8LgaxZEdM",
+    "N8Kgz2wn6f4",
+    "HK2QdT85a7k",
+    "NcG3QyyOhck",
+    "u-n28E_MHf8",
+    "7Boaa80WwU8",
+    "HQ7J1kVYPmw",
+    "YnDNN1HkRSQ",
+    "xNn-GCXSD3Q",
+    "VbT148jdEWc",
+    "I1R5ATGbs5o",
+    "7Ei9_V9fM68",
+    "In86SNE6sBo",
+    "ibrMiGHOy-E",
+    "ow2PLCubvJU",
+    "znvs8oMr2r8",
+    "1q5jOsEpRYg",
+    "4sZGyvMhEz8",
+    "roJV5KeHGxc"
+   ],
+   "besle": [
+    "UULFKaCalz5N5ienIbfPzEbYuA",
+    "UULFI3szCgzGTRBTF_2dVaTZdQ"
    ]
   }
  ]
