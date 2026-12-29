@@ -40,7 +40,9 @@ def ara(q):
     try:
         o = []
         for v in gez(veri('https://www.youtube.com/results?sp=EgIYAg%253D%253D&search_query=' + urllib.request.quote(q)), 'videoRenderer'):
-            k = v['ownerText']['runs'][0]; r = 'VERIFIED' in json.dumps(v.get('ownerBadges', []))
+            k = v['ownerText']['runs'][0]
+            if 'browseEndpoint' not in k.get('navigationEndpoint', {}): continue
+            r = 'VERIFIED' in json.dumps(v.get('ownerBadges', []))
             o.append(f"{'+' if r else ' '} {k['text']} {k['navigationEndpoint']['browseEndpoint'].get('canonicalBaseUrl','')} | {v['title']['runs'][0]['text'][:70]} | {(v.get('lengthText') or {}).get('simpleText')}")
         return q, o
     except Exception as e: return q, [repr(e)[:80]]
